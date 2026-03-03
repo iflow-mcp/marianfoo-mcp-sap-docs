@@ -1,0 +1,2 @@
+[2026-03-03] [分析完成] 项目类型分析: 这是一个Node.js项目，使用TypeScript开发，基于@modelcontextprotocol/sdk构建MCP服务端。支持stdio、HTTP SSE和Streamable-HTTP三种传输协议。提供5个工具：search(统一搜索)、fetch(获取文档)、abap_lint(ABAP代码检查)、abap_feature_matrix(ABAP特性矩阵)、sap_community_search(SAP社区搜索)。项目内容合规，为SAP文档搜索服务，无恶意代码。
+[2026-03-03] [测试成功] 本地测试通过：成功识别4个工具(search, fetch, abap_feature_matrix, sap_community_search)。测试环境：无需特殊环境变量配置。
